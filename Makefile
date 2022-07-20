@@ -39,9 +39,9 @@ LIBDIRS :=
 FWORKS :=
 
 # sources
-CFILES    :=
+CFILES    := src/main.c src/proof.c src/node.c
 CPPFILES  :=
-PUBHFILES :=
+PUBHFILES := src/proofnet.h
 PRVHFILES :=
 
 # test suite sources
