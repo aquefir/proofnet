@@ -26,7 +26,7 @@ INCLUDES :=
 INCLUDEL := src
 
 # space-separated library name list
-LIBS    :=
+LIBS    := sodium
 LIBDIRS :=
 
 # ‘3P’ are in-tree 3rd-party dependencies

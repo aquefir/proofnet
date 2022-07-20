@@ -30,8 +30,8 @@ typedef struct{
 }Peer;
 
 typedef struct{
-	Key64	k_sec, k_sig;
-	Key32	k_pub, k_aud;
+	Key64	k_sig;
+	Key32	k_sec, k_pub, k_aud;
 	
 	Peer*	peers;
 	int		peerct, peercap;
