@@ -1,11 +1,17 @@
 #include "stdint.h"
 #include "stdio.h"
+#include "string.h"
+
+#include "ui.h"
 
 #include "sodium.h"
 
 
 
 int main(int ac, char** av){
+	
+	char* text = "I heard there was a secret chord that David played and it pleased the lord, but you don't really care for music, do ya?";
+	parseProof(text, strlen(text));
 
 	printf("PK %i\n", crypto_box_PUBLICKEYBYTES);
 	printf("SK %i\n", crypto_box_SECRETKEYBYTES);
