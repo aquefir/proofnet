@@ -1,0 +1,12 @@
+rule	id
+
+{
+	id-card # {
+		Key		pubkey
+		String	name
+	}
+	Sign	sign
+}
+
+
+(checksign id-card sign)

@@ -1,0 +1,10 @@
+proof	satoshi-id
+rule	id
+
+{
+	id-card # {
+		pubkey	:	<key>
+		name	:	"satoshi"
+	}
+	sign	:	<sign>
+}
